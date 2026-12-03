@@ -1,5 +1,5 @@
 ---
-title: 'First day of 100 day challennge'
+title: 'Nature hike'
 date: '2026-12-1'
 tags: [hike]
 ---
@@ -20,4 +20,4 @@ Looking back over my systems notes and writing, intend to explore that more in t
 
 ## Reflections
 
-You can just do thigs.
+You can just do things.
