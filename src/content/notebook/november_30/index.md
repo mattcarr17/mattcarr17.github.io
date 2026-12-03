@@ -1,5 +1,5 @@
 ---
-title: 'First day of 100 day challennge'
+title: 'First day of 100 day challenge'
 date: '2026-11-30'
 tags: [calculus, mobility]
 ---
